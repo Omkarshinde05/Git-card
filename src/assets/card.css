@@ -1,0 +1,21 @@
+.profile-data{
+    display: flex;
+    /* border: 2px solid rgb(138, 136, 136); */
+    box-shadow: 3px 3px 5px 2px;
+     width: 600px;
+     margin: 30px;
+     background-color: rgb(211, 203, 203);
+}
+.profile-data .profile-details{
+    margin: 20px;
+    padding: 5px;
+}
+
+.profile-data img{
+    height: 200px;
+    width: 200px;
+    margin: 10px;
+}
+input{
+    height: 30px;
+}
